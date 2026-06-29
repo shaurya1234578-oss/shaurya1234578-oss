@@ -1,77 +1,44 @@
 # Shaurya Rajput
 
-## Data Analytics | Business Intelligence | Applied AI
+## Data Analytics Builder | Business Intelligence | Applied AI/ML
 
-I build business-focused data projects that turn raw datasets into decisions: dashboards, SQL analysis, forecasting workflows, customer intelligence, and AI-assisted insight systems.
+I build practical data products that convert raw business data into dashboards, SQL insights, forecasting models, and decision-ready recommendations. My current focus is analytics engineering, customer intelligence, retail forecasting, financial risk monitoring, and NLP-based market intelligence for internships in Data Analytics and AI/ML.
 
-Currently focused on Data Analytics, Business Intelligence, and Applied Machine Learning for real business use cases across retail, finance, customer analytics, and workforce intelligence.
+![Open to Data Analytics Intern Roles](https://img.shields.io/badge/Open%20To-Data%20Analytics%20Intern-0e75b6?style=flat-square)
+![Open to AI ML Engineer Intern Roles](https://img.shields.io/badge/Open%20To-AI%2FML%20Engineer%20Intern-4c1?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=shaurya1234578-oss&style=flat-square&color=0e75b6)
+![GitHub Repo Count](https://img.shields.io/badge/Public%20Projects-4%20Analytics%20Case%20Studies-blue?style=flat-square)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=shaurya1234578-oss&style=flat-square&color=0e75b6)](https://github.com/shaurya1234578-oss)
-[![GitHub followers](https://img.shields.io/github/followers/shaurya1234578-oss?label=Followers&style=flat-square)](https://github.com/shaurya1234578-oss?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/shaurya1234578-oss?affiliations=OWNER&style=flat-square&label=Repo%20Stars)](https://github.com/shaurya1234578-oss?tab=repositories)
+## Technical Stack
 
-## Technical Ecosystem
-
-| Area | Tools and Skills |
+| Area | Tools |
 |---|---|
 | Languages | Python, SQL |
-| Python Analytics | Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn |
-| Business Intelligence | Power BI, DAX, Tableau Desktop, Excel |
-| Databases | SQL querying, relational modeling, joins, aggregation, reporting views |
-| Applied AI and ML | Forecasting, segmentation, churn analysis, anomaly detection, NLP analytics |
-| Cloud and DevOps | AWS fundamentals, Git, GitHub, reproducible project structure |
+| Analytics | Pandas, NumPy, Scikit-Learn, XGBoost, Prophet |
+| BI and Visualization | Power BI, Tableau Desktop, Excel, Matplotlib, Seaborn |
+| Databases | MySQL-style schema design, analytical SQL, reporting views |
+| Applied AI/ML | Forecasting, RFM segmentation, KMeans, Logistic Regression, Isolation Forest, NLP keyword extraction |
+| Workflow | Git, GitHub, reproducible project structure, batch analytics pipelines |
 
-## Tooling
+## Featured Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+| Project | Result Summary | Link |
+|---|---|---|
+| Retail Demand Forecasting | Built an XGBoost and Prophet forecasting pipeline on 200 synthetic M5-style rows; XGBoost achieved MAE 118.4 and R2 0.88. | [View Repo](https://github.com/shaurya1234578-oss/Retail-Demand-Forecasting) |
+| Customer Analytics 360 | Created RFM segmentation with KMeans and churn scoring across 250 India-context customer records. | [View Repo](https://github.com/shaurya1234578-oss/Customer-Analytics-360) |
+| Job Market Intelligence | Built an NLP keyword pipeline over 150 synthetic NCR/India job posts to rank skills, roles, salaries, and locations. | [View Repo](https://github.com/shaurya1234578-oss/Job-Market-Intelligence) |
+| Financial Risk Monitor | Built a batch risk scoring and Isolation Forest anomaly pipeline over 300 synthetic transaction records, flagging 24 escalations. | [View Repo](https://github.com/shaurya1234578-oss/Financial-Risk-Monitor) |
 
-## Featured Portfolio Projects
+## GitHub Activity
 
-### [Retail Demand Forecasting](https://github.com/shaurya1234578-oss/Retail-Demand-Forecasting)
-End-to-end retail analytics case study for demand forecasting, inventory planning, and business intelligence reporting.
+![GitHub Stats](https://img.shields.io/badge/GitHub-Portfolio%20Remediation%20Active-181717?style=flat-square&logo=github)
 
-Core strengths: forecasting workflow, feature engineering, sales trend analysis, dashboard-ready data, inventory recommendations.
+## Open To Opportunities
 
-### [Customer Analytics 360](https://github.com/shaurya1234578-oss/Customer-Analytics-360)
-Customer intelligence framework for segmentation, churn risk analysis, lifetime value thinking, and growth recommendations.
-
-Core strengths: customer KPIs, segmentation logic, SQL reporting, Python scoring workflow, BI-ready executive metrics.
-
-### [Job Market Intelligence](https://github.com/shaurya1234578-oss/Job-Market-Intelligence)
-AI-assisted workforce analytics project for skill demand, hiring patterns, salary bands, and job-market trend reporting.
-
-Core strengths: job data modeling, keyword intelligence, market dashboards, role-skill mapping, hiring trend insights.
-
-### [Financial Risk Monitor](https://github.com/shaurya1234578-oss/Financial-Risk-Monitor)
-Financial risk analytics framework for transaction monitoring, anomaly flags, portfolio exposure, and risk reporting.
-
-Core strengths: risk indicators, anomaly scoring, SQL monitoring queries, executive dashboard design, escalation logic.
-
-## Portfolio Pillars
-
-| Pillar | What I Demonstrate |
-|---|---|
-| Advanced BI Dashboards | KPI design, executive reporting, DAX-style measures, trend analysis, business storytelling |
-| Database Architecture | Clean schemas, analytical queries, reusable views, optimized reporting logic |
-| Predictive Engineering | Python automation, feature engineering, baseline ML models, decision-focused outputs |
-| Business Communication | Executive summaries, actionable insights, clear documentation, recruiter-friendly presentation |
-
-## GitHub Analytics
-
-![Shaurya's GitHub stats](https://github-readme-stats.vercel.app/api?username=shaurya1234578-oss&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya1234578-oss&layout=compact&hide_border=true)
-
-## Current Direction
-
-I am building a focused AI and Data Analytics portfolio for internships and entry-level roles where business understanding, analytical thinking, and practical implementation matter together.
+Open to **Data Analytics Intern** and **AI/ML Engineer Intern** roles, especially in Noida, Delhi NCR, Gurugram, Bengaluru, Hyderabad, Mumbai, and Pune.
 
 ## Connect
 
-- GitHub: [shaurya1234578-oss](https://github.com/shaurya1234578-oss)
 - LinkedIn: [Shaurya Rajput](https://www.linkedin.com/in/shauryarajput143/)
+- Portfolio: [Project Portfolio Repository](https://github.com/shaurya1234578-oss/portfolio)
+- GitHub: [shaurya1234578-oss](https://github.com/shaurya1234578-oss)
